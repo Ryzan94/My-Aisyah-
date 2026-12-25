@@ -450,6 +450,21 @@ function frame(now) {
 build();
 document.fonts && document.fonts.load('700 100px Caveat').then(() => { if (S.writeT >= 0) prepName(); });
 requestAnimationFrame(frame);
+const bgMusic = new Audio("lagu.mp3");
+bgMusic.loop = true;
+
+function playSong() {
+  bgMusic.play().then(() => {
+    document.removeEventListener("pointerdown", playSong);
+    document.removeEventListener("click", playSong);
+    document.removeEventListener("touchend", playSong);
+  }).catch(() => {});
+}
+
+document.addEventListener("pointerdown", playSong);
+document.addEventListener("click", playSong);
+document.addEventListener("touchend", playSong);
+  
 </script>
 </body>
 </html>
