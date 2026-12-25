@@ -25,16 +25,12 @@ body{background:#05060a;color:#e9edf2}
 <canvas id="glass"></canvas>
 <div class="bar"><span id="clock">11:48 pm</span><span id="wx">rain · 9°</span></div>
 <div class="low"><p id="msg"></p><p id="hint">wipe the glass with your finger</p></div>
-<div class="credit">free code by <a href="https://www.instagram.com/sicscod.drops/" target="_blank" rel="noopener">@sicscod.drops</a></div>
-<script>
-// ===== Foggy Window · free code by @sicscod.drops =====
-// Send it: yoursite/?name=Delly&msg=missing%20you%20on%20nights%20like%20this&hue=335
 const P = new URLSearchParams(location.search);
 const CONFIG = {
-  name: P.get("name") || "Delly",                          // what appears in the fog
+  name: P.get("name") || "Aisyah",                          // what appears in the fog
   msg: P.get("msg") || "missing you on nights like this",  // the line under the window
   hue: +(P.get("hue") || 335),       // main neon colour of the city (0-360)
-  clock: "11:48 pm", weather: "rain · 9°",
+  clock: "9:00 pm", weather: "rain · 9°",
   strokesToReveal: 3,  // wipes before the name writes itself
   autoAfter: 9,        // seconds; writes anyway if nobody touches the glass
   finger: 21,          // wipe radius in px
