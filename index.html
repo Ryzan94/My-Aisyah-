@@ -25,6 +25,7 @@ body{background:#05060a;color:#e9edf2}
 <canvas id="glass"></canvas>
 <div class="bar"><span id="clock">11:48 pm</span><span id="wx">rain · 9°</span></div>
 <div class="low"><p id="msg"></p><p id="hint">wipe the glass with your finger</p></div>
+<script>
 const P = new URLSearchParams(location.search);
 const CONFIG = {
   name: P.get("name") || "Aisyah",                          // what appears in the fog
